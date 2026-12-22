@@ -12,6 +12,8 @@
 // Twelve months mirrors the brief's horizon exactly.
 // Commitment is demanded, so the line commits hard.
 // Earnings compound; narratives merely circulate.
+// Revision two: capex specifics replace generic claims.
+// Final check: side picked, horizon stated, reason given.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
   "AI stocks beat Bitcoin over the next 12 months: hyperscalers are pouring hundreds of billions into data centers that rent intelligence by the hour to every app, bank and hospital, while Bitcoin's halving story is already priced in and still needs a new believer.";
