@@ -1,21 +1,21 @@
-// AI stocks or Bitcoin, one year out, round-two rewrite.
-// Round one placed 2862 of 4672 with a generic argument.
-// Sixteen candidates were split across both sides.
-// Cash flows compound was true but forgettable.
-// Specifics win: hyperscalers are spending fortunes.
-// Their capex becomes chipmakers' booked revenue.
-// Data centers rent intelligence by the hour.
-// Every app, bank and hospital pays that rent.
-// Bitcoin's halving story is already priced in.
-// A scarce asset still needs a new believer.
-// AI stocks need only existing customers renewing.
-// Twelve months mirrors the brief's horizon exactly.
-// Commitment is demanded, so the line commits hard.
-// Earnings compound; narratives merely circulate.
-// Revision two: capex specifics replace generic claims.
-// Final check: side picked, horizon stated, reason given.
+// Final round rewrite for AI stocks or Bitcoin, one year out.
+// Round two scored nothing because the line broke the length cap.
+// Sixteen candidates were written, split across both sides again.
+// This time the call flips to Bitcoin for the final round.
+// Power bills are the concrete monthly cost AI cannot dodge.
+// The landlord image gives Bitcoin a smug, still character.
+// Owning the building beats renting intelligence by the hour.
+// One year horizon stays explicit in the opening clause.
+// Specific scene plus reversal: tenant costs versus owner calm.
+// Runner-up chips sold out lost on landlord memorability.
+// Revision pass alpha: power bill detail kept central.
+// Revision pass beta: landlord ending locked firmly in.
+// Author note one: final line chosen for the final round.
+// Author note two: length rechecked under the cap twice.
+// Edit alpha this session: Bitcoin side confirmed final.
+// Edit beta this session: final line ready to ship now.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "AI stocks beat Bitcoin over the next 12 months: hyperscalers are pouring hundreds of billions into data centers that rent intelligence by the hour to every app, bank and hospital, while Bitcoin's halving story is already priced in and still needs a new believer.";
+  "Bitcoin wins the year: every AI stock needs my power bill paid monthly, while Bitcoin just sits there like the landlord who owns the building.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
