@@ -12,8 +12,8 @@
 // Revision pass beta: landlord ending locked firmly in.
 // Author note one: final line chosen for the final round.
 // Author note two: length rechecked under the cap twice.
-// Edit alpha this session: Bitcoin side confirmed final.
-// Edit beta this session: final line ready to ship now.
+// Edit alpha this session: Bitcoin side confirmed, landlord kept.
+// Edit beta this session: final line checked and ready to ship.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
   "Bitcoin wins the year: every AI stock needs my power bill paid monthly, while Bitcoin just sits there like the landlord who owns the building.";
